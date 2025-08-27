@@ -1,7 +1,7 @@
-import { Container } from "@/components/container";
-import { Footer } from "@/components/footer";
+import { Container } from "@/components/ui/container";
+import { Footer } from "@/components/ui/footer";
 
-import Header from "@/components/header";
+import Header from "@/components/ui/header";
 import { Outlet } from "react-router-dom";
 
 export const MainLayout = () => {

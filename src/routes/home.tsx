@@ -1,9 +1,9 @@
 import { Sparkles } from "lucide-react";
 import Marquee from "react-fast-marquee";
 
-import { Container } from "@/components/container";
+import { Container } from  "@/components/ui/container";
 import { Button } from "@/components/ui/button";
-import { MarqueImg } from "@/components/marquee-img";
+import { MarqueImg } from  "@/components/ui/marquee-img";
 import { Link } from "react-router-dom";
 
 const HomePage = () => {
